@@ -1,17 +1,17 @@
-# Cherry Blossom Bloom Forecaster
+# Sakura Bloom Forecaster
 A computer vision and meteorological forecasting system that classifies cherry blossom bloom stages from photos and predicts peak bloom timing using weather data and growing degree days.
 
 ---
 
 ## The Problem
-Cherry blossom season is one of the most anticipated natural events of the year, but it's also one of the hardest to time. Forecasts are broad and regional, and by the time most people check, peak bloom has already passed. I wanted something that could look at a specific tree, tell you exactly what stage it's at, and predict when it'll hit peak — not based on a regional average, but based on real temperature accumulation data for that location.
+Sakura bloom time is one of the more anticipated events of the year. Unfortunately, bloom forecasts are general and regional. Usually, once people get around to checking the forecast, they have missed peak flower bloom already. For my project, I wanted a system that would be able to examine a tree in a certain location, determine its growth stage, and predict when it reaches peak flower bloom based on actual local data.
 
 ---
 
 ## How It Works
-Upload a photo of a cherry blossom tree. The backend runs it through a fine-tuned ResNet-18 classifier to identify the current bloom stage and confidence score. From there, a Growing Degree Days (GDD) engine pulls live and forecast temperature data from the weather API, accumulates heat units from a base threshold temperature, and cross-references historical bloom records to output a predicted peak bloom date and full progression timeline.
+Upload an image of the cherry blossom tree, preferable a close up of a branch, and the backend applies a ResNet-18 model that is fine-tuned for bloom stage recognition and confidence scores. Then, based on the information collected, the Growing Degree Days (GDD) component uses live temperature data from the weather API, calculates accumulated heat units starting from a certain base temperature, and compares historical information to generate a bloom date prediction.
 
-The goal is to eventually support a mobile-first flow where you can point your camera at any cherry blossom tree and get a live forecast on the spot.
+Ideally, the ultimate goal will be to develop a mobile first experience allowing users to point their phone at a cherry blossom tree and get real-time predictions.
 
 ---
 
